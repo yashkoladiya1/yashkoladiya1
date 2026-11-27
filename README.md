@@ -36,7 +36,6 @@
 ### 🚀 Currently Building
 
 - 📦 **SmartSupply AI** — Multi-role B2B procurement and warehouse management platform using Spring Boot, PostgreSQL with `pgvector`, and React.
-- 🔍 **LogLens AI** — Automated server log triage utility built with Spring Boot and Spring AI to classify runtime errors.
 
 ---
 
